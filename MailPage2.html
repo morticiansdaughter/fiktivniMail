@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light">
+    <title>E-mail schránka</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+      body {
+        margin: 0;
+        background-color: white;
+        font-family: "Work Sans", sans-serif;
+        color: black;
+      }
+
+      nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 60px;
+        background-color: #7090c2;
+      }
+
+      h1 {
+        font-size: 24px;
+        font-weight: 400;
+        margin: 0;
+        padding-top: 15px;
+        padding-left: 30px;
+      }
+
+      .menu {
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 200px;
+        height: 100%;
+        background-color: #a2badf;
+      }
+
+      .menu p {
+        margin: 0;
+        padding: 15px 30px;
+      }
+
+      .aktivni {
+        font-weight: 700;
+      }
+
+      .maily {
+        position: absolute;
+        top: 90px;
+        left: 230px;
+        width: 600px;
+      }
+
+      .mail {
+        border-bottom: 1px solid #a2badf;
+        padding: 15px;
+      }
+
+      .mail summary {
+        cursor: pointer;
+        font-weight: 700;
+      }
+
+      .mail p {
+        margin-top: 15px;
+      }
+
+      .odesilatel {
+        opacity: 50%;
+      }
+    </style>
+
+
+  </head>
+
+  <body>
+
+    <nav>
+      <h1>Moje schránka</h1>
+    </nav>
+
+    <div class="menu">
+      <p class="aktivni">Doručené</p>
+      <p>Odeslané</p>
+      <p>Koncepty</p>
+      <p>Spam</p>
+      <p>Koš</p>
+    </div>
+
+    <div class="maily">
+      <details class="mail">
+        <summary>Přihlášení z neznámého zařízení
+        <p class="odesilatel">discord.support@fiktivnimail.com</p>
+        </summary>
+        <p>Dobrý den,<br> Zaznamenali jsme pokus o přihlášení z neznámého zařízení na Váš účet.<br>
+          <p>Váš účet: tohleje.tvujmail@fiktivnimail.com </p>
+          <p>Datum: Dnes, 2:41 </p> 
+          <p>Zařízení: DESKTOP-1A2B3C (Windows 11)</p>
+          <h3>Nejste to vy?</h3>
+          <a href="mailpageFlag.html">Změnit heslo</a>
+        </p>
+      </details>
+    </div>
+
+  </body>
+</html>

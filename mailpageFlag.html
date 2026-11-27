@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<head>
+<style>
+
+    .flag { display: none; }
+
+    .flag.visible { display: block; color: green; font-weight: bold; font-size:24px }
+
+    video { max-width: 100%; }
+
+    body {
+        text-align: center;
+        font-family: "times new roman", Times, serif;
+    }
+
+    p {
+        font-size: 24px;
+    }
+
+    h1 {
+        text-decoration: underline;
+        font-family: "times new roman", Times, serif;
+        margin-top: 50px;
+        
+    }
+</style>
+</head>
+<body>
+    <br>
+    <h1>Vysvětlení</h1>
+    <p>Někdo už zjistil tvoje heslo a pokoušel se přihlásit na tvůj účet. Útočníci v současnosti používají automatizované nástroje k pokusům o krádež hesel.<br>
+         Bruteforce útoky jsou běžné a mohou být nebezpečné, pokud cílová služba postrádá dostatečná bezpečnostní opatření, ale nejsou vždy úspěšné.</p>
+         <h1>Nejdřív si zhlédni video, potom se zobrazí flag:</h1>
+
+
+           <video id="videoBruteforce" width="640" controls>
+            <source src="videoBruteforce.mp4" type="video/mp4">
+            </video>
+
+         <p class="flag" id="flag">FLAG(neignoruj_nebezpeci_zmen_heslo)</p>
+
+          <script>
+        const video = document.getElementById('videoBruteforce');
+        const flag = document.getElementById('flag');
+
+        video.addEventListener('ended', function() {
+            flag.classList.add('visible');
+        });
+    </script>
+</body>
+</html>
